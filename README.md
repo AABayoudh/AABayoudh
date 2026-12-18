@@ -25,7 +25,7 @@
 - 🥇 1st place, ISTIC Robots 2.0 (all-terrain, 2025)
 - 🥈 2nd place, ESPRIT RAS Robots 2.0 (all-terrain, 2024)
 - 🥈 2nd place, ISET AI Challenge (2025)
-- 🥉 3rd place, RobotekIR 3.0, ISET Radès (line follower)
+- 🥉 3rd place, RobotekIR 3.0, ISET Radès (line follower, 2025)
 
 ### Skills
 
